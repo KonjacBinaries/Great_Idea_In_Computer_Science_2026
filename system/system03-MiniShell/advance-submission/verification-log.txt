@@ -1,0 +1,26 @@
+Ubuntu 26.04.1 LTS
+Linux 6.18.58.1-microsoft-standard-WSL2
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+shell.cpp SHA-256: 0da6c820e7cb8128e2b78c8b7b3a782d7fc3e6774b9b657bb0aa008d4a860f3e
+Build: g++ -std=c++17 shell.cpp -o minishell
+Compare: exact stdout after CRLF normalization, empty stderr, exit status 0
+PASS example1
+PASS example2
+PASS example3
+PASS example4
+PASS example5
+PASS example6
+PASS example7
+PASS example8
+PASS cd-redirection-cwd
+PASS cd-redirection-fails
+PASS cd-needs-argument
+PASS ls-argument-and-stdin
+PASS pipeline-final-result
+PASS pipeline-runtime-error
+PASS pipeline-syntax-error
+PASS exit-standalone
+PASS blank-crlf-eof
+PASS pipeline-command-arguments
+Course examples: 8/8
+Additional cases: 10/10
